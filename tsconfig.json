@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                // Version du JavaScript généré
+    "module": "commonjs",           // Système de modules utilisé (Node.js)
+    "rootDir": "./src",             // Dossier source des fichiers TypeScript
+    "outDir": "./dist",             // Dossier de sortie des fichiers compilés
+    "strict": true,                 // Active toutes les vérifications strictes
+    "esModuleInterop": true         // Permet une meilleure compatibilité avec les modules CommonJS
+  }
+}
